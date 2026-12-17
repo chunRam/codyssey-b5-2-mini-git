@@ -1,0 +1,29 @@
+init "Zoe Kim"
+branch orphan
+commit "Initial commit"
+branch feature
+switch feature
+user "Amy Lee"
+commit "Add Login feature login"
+switch main
+user "Zoe Kim"
+commit "Add payment feature"
+log
+path 000002 000003
+merge feature
+log
+path 000004 000001
+ancestors 000004
+search LOGIN
+search "add login"
+search --author="Amy Lee"
+log --sort-by=author
+log --sort-by=date
+switch orphan
+commit "Independent root"
+path 000001 000005
+switch missing
+ancestors ffffff
+commit missing quotes
+diff examples/before.txt examples/after.txt
+quit
